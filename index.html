@@ -27,8 +27,8 @@ header p{margin:6px 0 0;font-size:17px;color:#374151}
 .notch{position:absolute;top:17px;left:50%;width:64px;height:17px;margin-left:-32px;background:#0b1b20;border-radius:12px;z-index:3}
 .gloss{position:absolute;inset:9px;border-radius:36px;background:linear-gradient(115deg,rgba(255,255,255,.28),transparent 35%);pointer-events:none;z-index:2}
 .shadow{width:230px;height:26px;border-radius:50%;background:radial-gradient(#0004,transparent 70%);margin-top:6px}
-.tabs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:14px 16px 0}
-.tab{font-family:inherit;font-size:16px;font-weight:700;min-height:44px;padding:0 20px;border-radius:99px;border:1px solid #E5DED2;background:#fff;color:var(--teal);cursor:pointer}
+.tabs{display:flex;flex-wrap:nowrap;gap:4px;justify-content:center;padding:14px 6px 0;direction:rtl}
+.tab{font-family:inherit;font-size:12px;font-weight:700;min-height:44px;padding:0 7px;border-radius:99px;white-space:nowrap;flex:0 0 auto;border:1px solid #E5DED2;background:#fff;color:var(--teal);cursor:pointer}
 .tab.on{background:var(--teal);color:#fff;border-color:var(--teal)}
 .tab:focus-visible,.reset:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
 .hint{margin:14px 0 0;font-size:14px;color:#4B5563}
@@ -38,19 +38,19 @@ footer{margin-top:auto;padding:28px 16px 20px;font-size:13px;color:#4B5563;text-
 </head>
 <body>
 <header><h1>حيّنا بين يديك</h1><p>اسحب الهاتف لتديره، وبدّل بين شاشات التطبيق.</p></header>
-<div class="tabs" role="tablist"><button class="tab" data-i="0">البداية</button><button class="tab on" data-i="1">الرئيسية</button><button class="tab" data-i="2">إضافة نشاط</button><button class="tab" data-i="3">الباقات</button></div>
-<div style="text-align:center"><button class="reset" id="reset">عرض أمامي</button></div>
+<div class="tabs" role="tablist"><button class="tab" data-i="0">البداية</button><button class="tab on" data-i="1">الرئيسية</button><button class="tab" data-i="2">إضافة نشاط</button><button class="tab" data-i="3">الباقات</button><button class="reset" id="reset" style="margin:0;padding:0 7px;font-size:12px;border-radius:99px;white-space:nowrap;flex:0 0 auto">عرض أمامي</button></div>
+
 <div class="stage" id="stage" aria-label="هاتف ثلاثي الأبعاد يعرض التطبيق">
 <div class="phone" id="phone">
 <div class="edge" style="transform:translateZ(-9px)"></div><div class="edge" style="transform:translateZ(-7px)"></div><div class="edge" style="transform:translateZ(-5px)"></div><div class="edge" style="transform:translateZ(-3px)"></div><div class="edge" style="transform:translateZ(-1px)"></div><div class="edge" style="transform:translateZ(1px)"></div><div class="edge" style="transform:translateZ(3px)"></div><div class="edge" style="transform:translateZ(5px)"></div><div class="edge" style="transform:translateZ(7px)"></div><div class="edge" style="transform:translateZ(9px)"></div>
 <div class="back"><svg width="70" height="70" viewBox="0 0 24 24" fill="none" stroke="#F0A259" stroke-width="1.6" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg></div>
 <div class="front"><div class="notch"></div><div class="screen" id="screen">
-<img id="im0" alt="شاشة البداية" src="s0.webp" style="opacity:0"><img id="im1" alt="الشاشة الرئيسية" src="s1.webp"><img id="im2" alt="إضافة نشاط" src="s2.webp" style="opacity:0"><img id="im3" alt="صفحة الباقات" src="s3.webp" style="opacity:0">
+<img id="im0" alt="شاشة البداية" src="s0.webp" style="opacity:0"><img id="im1" alt="الشاشة الرئيسية" src="s1.webp"><img id="im2" alt="إضافة نشاط" src="s2.webp" style="opacity:0"><img id="im3" alt="صفحة الباقات" src="s3b.webp" style="opacity:0">
 </div></div><div class="gloss"></div>
 </div></div>
 <div class="shadow"></div>
 <p class="hint">كل الشاشات من التطبيق الفعلي.</p>
-<section style="max-width:980px;margin:8px auto 0;padding:0 14px"><h2 style="font-size:20px;color:#173F49;margin:18px 0 10px;text-align:center">نظرة شاملة على التطبيق</h2><img src="overview.webp?v=1" alt="نظرة شاملة على تطبيق حيّنا: تطبيق الأهالي وأصحاب الأنشطة والمشرف وقاعدة البيانات وحزمة التسليم" style="width:100%;height:auto;border-radius:16px;border:1px solid #EBE2D3;display:block" loading="lazy"></section>
+<section style="max-width:980px;margin:8px auto 0;padding:0 14px"><h2 style="font-size:20px;color:#173F49;margin:18px 0 10px;text-align:center">نظرة شاملة على التطبيق</h2><img src="overview2.webp" alt="نظرة شاملة على تطبيق حيّنا: تطبيق الأهالي وأصحاب الأنشطة والمشرف وقاعدة البيانات وحزمة التسليم" style="width:100%;height:auto;border-radius:16px;border:1px solid #EBE2D3;display:block" loading="lazy"></section>
 <footer>جميع الحقوق محفوظة © 2026 خدمات الإنترنت الشاملة</footer>
 <script>
 (function(){
