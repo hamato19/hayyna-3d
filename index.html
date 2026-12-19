@@ -14,7 +14,7 @@ body{margin:0;min-height:100vh;font-family:'Tajawal',system-ui,sans-serif;backgr
 header{text-align:center;padding:28px 20px 0}
 h1{margin:0;font-size:clamp(28px,5vw,44px);font-weight:800;color:var(--teal)}
 header p{margin:6px 0 0;font-size:17px;color:#374151}
-.stage{perspective:1400px;width:100%;display:flex;justify-content:center;padding:34px 0 10px;touch-action:none;cursor:grab;user-select:none}
+.stage{perspective:1400px;width:100%;display:flex;justify-content:center;padding:18px 0 6px;touch-action:pan-y;cursor:grab;user-select:none}
 .stage:active{cursor:grabbing}
 .phone{position:relative;width:270px;height:585px;transform-style:preserve-3d;transform:rotateX(-6deg) rotateY(-28deg)}
 .edge,.front,.back{position:absolute;inset:0;border-radius:44px}
@@ -38,6 +38,8 @@ footer{margin-top:auto;padding:28px 16px 20px;font-size:13px;color:#4B5563;text-
 </head>
 <body>
 <header><h1>حيّنا بين يديك</h1><p>اسحب الهاتف لتديره، وبدّل بين شاشات التطبيق.</p></header>
+<div class="tabs" role="tablist"><button class="tab" data-i="0">البداية</button><button class="tab on" data-i="1">الرئيسية</button><button class="tab" data-i="2">إضافة نشاط</button><button class="tab" data-i="3">الباقات</button></div>
+<div style="text-align:center"><button class="reset" id="reset">عرض أمامي</button></div>
 <div class="stage" id="stage" aria-label="هاتف ثلاثي الأبعاد يعرض التطبيق">
 <div class="phone" id="phone">
 <div class="edge" style="transform:translateZ(-9px)"></div><div class="edge" style="transform:translateZ(-7px)"></div><div class="edge" style="transform:translateZ(-5px)"></div><div class="edge" style="transform:translateZ(-3px)"></div><div class="edge" style="transform:translateZ(-1px)"></div><div class="edge" style="transform:translateZ(1px)"></div><div class="edge" style="transform:translateZ(3px)"></div><div class="edge" style="transform:translateZ(5px)"></div><div class="edge" style="transform:translateZ(7px)"></div><div class="edge" style="transform:translateZ(9px)"></div>
@@ -47,8 +49,6 @@ footer{margin-top:auto;padding:28px 16px 20px;font-size:13px;color:#4B5563;text-
 </div></div><div class="gloss"></div>
 </div></div>
 <div class="shadow"></div>
-<div class="tabs" role="tablist"><button class="tab" data-i="0">البداية</button><button class="tab on" data-i="1">الرئيسية</button><button class="tab" data-i="2">إضافة نشاط</button><button class="tab" data-i="3">الباقات</button></div>
-<button class="reset" id="reset">عرض أمامي</button>
 <p class="hint">كل الشاشات من التطبيق الفعلي.</p>
 <footer>جميع الحقوق محفوظة © 2026 خدمات الإنترنت الشاملة</footer>
 <script>
